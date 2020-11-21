@@ -7,7 +7,7 @@ This method provides you an immediate result `Story` instead of a `StoryResult` 
 
 Here is an example of the first method.
 
-```
+```java
 public void get(String URL){
    // A simple function that retrieves data of the story from the URL and once finish, it will then hand an Optional<Story> which we will check
    // if the Optional is not empty, on further versions of Java, there is also a function called ifPresentOrElse.
@@ -21,7 +21,7 @@ This method will provide you several `StoryResult` containing the short synopsis
 
 An example of this method:
 
-```
+```java
 public void search(String keyword){
    // Same as the other one, except this one returns a List<StoryResult>
    new Amatsuki().searchStory("A Dream Foretold").thenAccept(result -> result.ifPresent(storyResults -> System.out.println(storyResults.get(0).getName()));
